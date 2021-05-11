@@ -1,3 +1,5 @@
 Welcome to the playground wiki!
 
-# Models in the playground 
+# OneDM model adoption
+
+[Draft template for model adoption](Home)
