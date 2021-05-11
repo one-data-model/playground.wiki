@@ -6,9 +6,9 @@
 	Model-name: <human readable form>
 	Proposed-name: <Proposed name in adopted repo>
 	Description: <high level model description>
-	Ecosystem: <if any>
-	Model-responsible: <name of promotor >
-	email: <of promotor>
+	Source-Ecosystem: <if any>
+	Submission-responsible: <name of promoter>
+	email: <of promoter>
 	submit-date: <date>
 	Status: <new/re-review>
 
@@ -22,7 +22,7 @@
 
 	SDF-verification-passed: <true/false>
 	OneDM-terminology-review-passed: <true/false>
-	# Return-to-contributor if any of the above is checked 
+	# Return-to-contributor if any of the above is checked
 
 
 	# ----------------
@@ -39,9 +39,9 @@
 
 	Review_board_decision: <back to contributor w comments/spin up convergence activity/to community for last call>
 	Review_board_date: <date>
-	
+
 	# ----------------
-	# Last call 
+	# Last call
 
 	LC_Start_date: <date>
 	LC_End_date: <date + 2 weeks>
@@ -61,4 +61,3 @@
 	Check_here_when_done: <X>
 
 	# Secretary archives this file in adopted models repo to maintain bit trail
-
