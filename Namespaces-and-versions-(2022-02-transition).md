@@ -13,3 +13,10 @@ For example
 ```
 
 (The ecosystem can also supply its own prefix, if it wants.)  URIs are not intended to resolve, so any source of stable URIs can be used, including https://github.com/ecosystem1/randomname.
+
+For versions, will use ecosystem extension for ecosystem models. For example
+```
+"info" : {
+ "oma:version" : "1.1"
+}
+```
