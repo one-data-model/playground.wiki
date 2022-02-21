@@ -1,0 +1,1 @@
+Document what we are doing for namespaces and versions (2022-02 transition).
