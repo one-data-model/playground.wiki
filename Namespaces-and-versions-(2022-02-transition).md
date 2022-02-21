@@ -9,7 +9,7 @@ For example
 "namespace" : {
  "ocf" : "https://onedm.org/ecosystem/ocf"
 },
-"defaultNamespace" : "ocf
+"defaultNamespace" : "ocf"
 ```
 
 (The ecosystem can also supply its own prefix, if it wants.)  URIs are not intended to resolve, so any source of stable URIs can be used, including https://github.com/ecosystem1/randomname.
